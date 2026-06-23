@@ -44,6 +44,7 @@ I'm a Computer Science student passionate about building data-driven solutions a
 
 | Project | Tech | Description |
 |---|---|---|
+| [Data-Warehouse-Project](https://github.com/sdaregave19/Data-Warehouse-Project) | SQL | 
 | [PASS-GUARD](https://github.com/sdaregave19/PASS-GUARD) | Python | Secure password manager |
 | [Student Performance Analytics](https://github.com/sdaregave19/Student-Performance-Analytics-System) | Python | Analytics system for student data |
 | [Quotes Generator](https://github.com/sdaregave19/Quotes-Generator) | CSS · JS | Dynamic quote display web app |
