@@ -44,7 +44,8 @@ I'm a Computer Science student passionate about building data-driven solutions a
 
 | Project | Tech | Description |
 |---|---|---|
-| [Data-Warehouse-Project](https://github.com/sdaregave19/Data-Warehouse-Project) | SQL | 
+| [Spotify Data Engineering Pipeline](https://github.com/sdaregave19/Spotify-Data-Engineering-Pipeline) | AWS · PySpark · SQL | End-to-end cloud data pipeline for processing and analyzing Spotify data |
+| [Data-Warehouse-Project](https://github.com/sdaregave19/Data-Warehouse-Project) | SQL | Data warehouse and analytics project |
 | [PASS-GUARD](https://github.com/sdaregave19/PASS-GUARD) | Python | Secure password manager |
 | [Student Performance Analytics](https://github.com/sdaregave19/Student-Performance-Analytics-System) | Python | Analytics system for student data |
 | [Quotes Generator](https://github.com/sdaregave19/Quotes-Generator) | CSS · JS | Dynamic quote display web app |
